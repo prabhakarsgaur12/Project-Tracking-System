@@ -1,0 +1,18 @@
+.developer-layout{
+    display:flex;
+    min-height:100vh;
+    background:#f4f6f9;
+}
+
+.developer-main{
+    flex:1;
+    margin-left:260px;
+    display:flex;
+    flex-direction:column;
+}
+
+.developer-content{
+    padding:20px;
+    background:#f4f6f9;
+    min-height:calc(100vh - 70px);
+}

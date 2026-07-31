@@ -1,0 +1,70 @@
+.myprojects-container{
+    padding:30px;
+}
+
+.myprojects-header{
+    margin-bottom:25px;
+}
+
+.myprojects-header h2{
+    font-size:28px;
+    font-weight:700;
+    color:#222;
+}
+
+.myprojects-header p{
+    color:#777;
+    margin-top:5px;
+}
+
+.project-table{
+    width:100%;
+    border-collapse:collapse;
+    background:#fff;
+    border-radius:12px;
+    overflow:hidden;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+}
+
+.project-table th{
+    background:#f4f6fa;
+    padding:16px;
+    text-align:left;
+}
+
+.project-table td{
+    padding:16px;
+    border-bottom:1px solid #eee;
+}
+
+.project-table tr:hover{
+    background:#fafafa;
+}
+
+.status{
+    padding:7px 18px;
+    border-radius:20px;
+    font-weight:600;
+    display:inline-block;
+}
+
+.status.Active{
+    background:#d9f8e5;
+    color:#0d8b3e;
+}
+
+.status.Completed{
+    background:#dff6ff;
+    color:#0067b8;
+}
+
+.status.In\ Progress{
+    background:#fff3cd;
+    color:#d97706;
+}
+
+.loading,
+.error{
+    padding:40px;
+    text-align:center;
+}

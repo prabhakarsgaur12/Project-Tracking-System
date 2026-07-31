@@ -1,0 +1,535 @@
+/* ===========================================
+   DASHBOARD CSS
+=========================================== */
+
+body {
+  background: linear-gradient(135deg, #eef2ff, #f8fafc);
+  font-family: "Poppins", sans-serif;
+}
+
+.dashboard-container {
+  padding: 30px;
+  min-height: 100vh;
+}
+
+/* ===========================================
+   GLASS EFFECT
+=========================================== */
+
+.glass {
+  background: rgba(255, 255, 255, 0.72);
+  -webkit-backdrop-filter: blur(18px);
+  backdrop-filter: blur(18px);
+
+  border: 1px solid rgba(255, 255, 255, 0.4);
+
+  border-radius: 20px;
+
+  box-shadow:
+      0 8px 25px rgba(0,0,0,.08);
+
+  transition: .35s;
+}
+
+.glass:hover{
+    transform:translateY(-4px);
+    box-shadow:0 15px 35px rgba(0,0,0,.12);
+}
+
+/* ===========================================
+   HEADER
+=========================================== */
+
+.header-box{
+
+    padding:35px;
+}
+
+.clock-box{
+
+    padding:35px;
+    text-align:center;
+}
+
+.welcome-text{
+
+    font-size:34px;
+    font-weight:700;
+    color:#222;
+}
+
+.username{
+
+    color:#4f46e5;
+}
+
+.greeting{
+
+    margin-top:12px;
+    font-size:22px;
+    color:#555;
+    font-weight:600;
+}
+
+.header-subtitle{
+
+    margin-top:10px;
+    color:#666;
+    font-size:16px;
+}
+
+.live-clock{
+
+    margin-top:15px;
+    color:#4f46e5;
+    font-weight:700;
+    font-size:32px;
+}
+
+/* ===========================================
+   DASHBOARD CARDS
+=========================================== */
+
+.dashboard-card{
+
+    border:none;
+    border-radius:20px;
+    overflow:hidden;
+    color:#fff;
+
+    transition:.35s;
+    cursor:pointer;
+}
+
+.dashboard-card:hover{
+
+    transform:translateY(-8px) scale(1.03);
+}
+
+.dashboard-card .card-body{
+
+    padding:28px;
+}
+
+.dashboard-card h6{
+
+    margin-top:15px;
+    opacity:.95;
+    letter-spacing:.5px;
+}
+
+.dashboard-card h2{
+
+    font-size:42px;
+    font-weight:700;
+}
+
+.card-icon{
+
+    width:65px;
+    height:65px;
+
+    border-radius:50%;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    font-size:28px;
+
+    background:rgba(255,255,255,.2);
+}
+
+/* ===========================================
+   CARD COLORS
+=========================================== */
+
+.project-card{
+
+    background:linear-gradient(135deg,#4f46e5,#7c3aed);
+}
+
+.task-card{
+
+    background:linear-gradient(135deg,#2563eb,#06b6d4);
+}
+
+.complete-card{
+
+    background:linear-gradient(135deg,#16a34a,#22c55e);
+}
+
+.pending-card{
+
+    background:linear-gradient(135deg,#ef4444,#f97316);
+}
+
+/* ===========================================
+   SECTION CARD
+=========================================== */
+
+.dashboard-section{
+
+    border:none;
+    border-radius:22px;
+}
+
+.dashboard-section .card-body{
+
+    padding:28px;
+}
+
+.section-title{
+
+    font-size:24px;
+    font-weight:700;
+    color:#222;
+}
+
+/* ===========================================
+   PROGRESS BAR
+=========================================== */
+
+.progress-custom{
+
+    height:16px;
+    border-radius:20px;
+    overflow:hidden;
+    margin-top:20px;
+}
+
+.progress-badge{
+
+    font-size:15px;
+    padding:8px 18px;
+    border-radius:30px;
+}
+
+/* ===========================================
+   CIRCLE PROGRESS
+=========================================== */
+
+.progress-circle{
+
+    width:170px;
+    height:170px;
+
+    margin:30px auto;
+
+    position:relative;
+}
+
+.progress-circle svg{
+
+    transform:rotate(0deg);
+}
+
+.circle-content{
+
+    position:absolute;
+
+    inset:0;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    flex-direction:column;
+}
+
+.circle-content h2{
+
+    font-size:34px;
+    font-weight:700;
+    color:#4f46e5;
+}
+
+.circle-content small{
+
+    color:#777;
+    font-size:15px;
+}/* ===========================================
+   TODAY'S GOAL CARD
+=========================================== */
+
+.goal-box {
+  background: linear-gradient(135deg, #4f46e5, #7c3aed);
+  color: #fff;
+  border-radius: 18px;
+  padding: 30px;
+  text-align: center;
+  min-height: 320px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  box-shadow: 0 15px 35px rgba(79, 70, 229, 0.25);
+}
+
+.goal-box h5 {
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.goal-box p {
+  margin: 20px 0;
+  font-size: 15px;
+  line-height: 1.8;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+/* ===========================================
+   LIST GROUP
+=========================================== */
+
+.list-group-item {
+  border: none !important;
+  background: transparent !important;
+}
+
+.list-item {
+  margin-bottom: 12px;
+  border-radius: 14px !important;
+  padding: 16px 18px !important;
+  background: #f8f9ff !important;
+  transition: all 0.35s ease;
+  cursor: pointer;
+}
+
+.list-item:hover {
+  transform: translateX(8px);
+  background: #eef2ff !important;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.list-item strong {
+  color: #222;
+  font-size: 16px;
+}
+
+.list-item small {
+  font-size: 13px;
+  color: #6c757d;
+}
+
+/* ===========================================
+   BADGES
+=========================================== */
+
+.badge {
+  font-size: 13px;
+  padding: 8px 14px;
+  border-radius: 30px;
+}
+
+/* ===========================================
+   FOOTER
+=========================================== */
+
+.footer-card {
+  border: none;
+  border-radius: 22px;
+  margin-bottom: 30px;
+}
+
+.footer-card .card-body {
+  padding: 30px;
+}
+
+.footer-card h5 {
+  font-weight: 700;
+  color: #4f46e5;
+}
+
+.footer-card p {
+  color: #666;
+  margin-top: 10px;
+}
+
+/* ===========================================
+   CUSTOM SCROLLBAR
+=========================================== */
+
+::-webkit-scrollbar {
+  width: 9px;
+}
+
+::-webkit-scrollbar-track {
+  background: #edf2f7;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #6366f1;
+  border-radius: 20px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #4338ca;
+}
+
+/* ===========================================
+   ANIMATIONS
+=========================================== */
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.dashboard-card,
+.dashboard-section,
+.header-box,
+.clock-box,
+.footer-card {
+  animation: fadeUp 0.8s ease;
+}
+
+.dashboard-card {
+  animation-delay: 0.1s;
+}
+
+.dashboard-section {
+  animation-delay: 0.2s;
+}
+
+/* Floating Effect */
+
+@keyframes floating {
+  0% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-5px);
+  }
+
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+.progress-circle {
+  animation: floating 3s ease-in-out infinite;
+}
+
+/* Glow Effect */
+
+.dashboard-card:hover {
+  box-shadow: 0 18px 40px rgba(79, 70, 229, 0.25);
+}
+
+.goal-box:hover {
+  transform: translateY(-6px);
+  transition: 0.35s;
+}
+
+/* ===========================================
+   RESPONSIVE
+=========================================== */
+
+@media (max-width: 992px) {
+  .dashboard-container {
+    padding: 20px;
+  }
+
+  .welcome-text {
+    font-size: 28px;
+  }
+
+  .live-clock {
+    font-size: 26px;
+  }
+
+  .goal-box {
+    min-height: auto;
+  }
+
+  .progress-circle {
+    width: 150px;
+    height: 150px;
+  }
+
+  .circle-content h2 {
+    font-size: 30px;
+  }
+}
+
+@media (max-width: 768px) {
+  .dashboard-container {
+    padding: 15px;
+  }
+
+  .header-box,
+  .clock-box {
+    padding: 25px;
+    text-align: center;
+  }
+
+  .dashboard-card {
+    margin-bottom: 10px;
+  }
+
+  .dashboard-card h2 {
+    font-size: 34px;
+  }
+
+  .section-title {
+    font-size: 20px;
+  }
+
+  .goal-box {
+    padding: 25px;
+  }
+
+  .goal-box h5 {
+    font-size: 20px;
+  }
+
+  .progress-circle {
+    width: 135px;
+    height: 135px;
+  }
+}
+
+@media (max-width: 576px) {
+  .welcome-text {
+    font-size: 22px;
+  }
+
+  .greeting {
+    font-size: 18px;
+  }
+
+  .header-subtitle {
+    font-size: 14px;
+  }
+
+  .dashboard-card .card-body {
+    padding: 22px;
+  }
+
+  .dashboard-card h2 {
+    font-size: 28px;
+  }
+
+  .card-icon {
+    width: 55px;
+    height: 55px;
+    font-size: 24px;
+  }
+
+  .footer-card .card-body {
+    padding: 22px;
+  }
+}

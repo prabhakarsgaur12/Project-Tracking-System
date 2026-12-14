@@ -7,6 +7,9 @@ from auth.jwt_handler import SECRET_KEY, ALGORITHM
 
 class JWTBearer(HTTPBearer):
 
+    def __init__(self):
+        super().__init__(auto_error=False)
+
     async def __call__(self, request: Request):
 
         credentials: HTTPAuthorizationCredentials = await super().__call__(request)
